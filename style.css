@@ -1,0 +1,336 @@
+/* ==========================================
+   Adventure Time Website Styles
+   ========================================== */
+
+/* Global Styles */
+body, html {
+    height: 100%;
+    font-family: "Lato", sans-serif;
+    line-height: 1.8;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+/* Hero Section with Parallax Effect and Slideshow */
+.hero-section {
+    min-height: 600px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.hero-slideshow {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+.hero-slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    opacity: 0;
+    transition: opacity 1.5s ease-in-out;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5));
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 48px 16px;
+}
+
+.hero-title {
+    color: #fff;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.7);
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.hero-subtitle {
+    color: #FFD700;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    margin-top: 16px;
+}
+
+/* Navigation Bar */
+.w3-top {
+    z-index: 1000;
+}
+
+.w3-bar .w3-button {
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.w3-bar .w3-button:hover {
+    background-color: #4CAF50 !important;
+    color: white !important;
+}
+
+/* Character Cards */
+.character-card {
+    background-color: #f1f1f1;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 350px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.character-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.finn-card {
+    background: linear-gradient(135deg, #64B5F6 0%, #2196F3 100%);
+}
+
+.jake-card {
+    background: linear-gradient(135deg, #FFD54F 0%, #FFA726 100%);
+}
+
+.pb-card {
+    background: linear-gradient(135deg, #F48FB1 0%, #E91E63 100%);
+}
+
+.character-image {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    padding: 20px;
+    background: transparent;
+}
+
+.character-info {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 12px;
+}
+
+.character-desc {
+    font-size: 14px;
+    margin: 8px 0 0 0;
+    color: #666;
+}
+
+/* Episodes Section */
+.episodes-section {
+    background-color: #f9f9f9;
+}
+
+.episode-badge {
+    background-color: #4CAF50;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+.episode-list {
+    list-style: none;
+    padding: 0;
+}
+
+.episode-item {
+    border-bottom: 1px solid #ddd !important;
+    transition: background-color 0.3s;
+}
+
+.episode-item:hover {
+    background-color: #f1f1f1;
+}
+
+.episode-item:last-child {
+    border-bottom: none !important;
+}
+
+.episode-content {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.episode-image {
+    width: 200px;
+    height: 120px;
+    border-radius: 8px;
+    flex-shrink: 0;
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.episode-image:hover {
+    transform: scale(1.05);
+}
+
+.slumber-party-img {
+    background-image: url('https://static.wikia.nocookie.net/adventuretimewithfinnandjake/images/3/38/Titlecard_S1E1_slumberpartypanic.png');
+}
+
+.remember-you-img {
+    background-image: url('https://www.happypostcrossingshop.com/cdn/shop/products/Adventure_Time_Postcard_14_grande.jpg');
+}
+
+.comet-img {
+    background-image: url('https://static.wikia.nocookie.net/adventuretimewithfinnandjake/images/4/47/Titlecard_S6E43_thecomet.png');
+}
+
+.episode-details {
+    flex: 1;
+}
+
+.episode-details p {
+    margin: 8px 0;
+    color: #666;
+}
+
+/* Gallery Items */
+.gallery-item {
+    height: 250px;
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.gallery-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+
+.gallery-item .w3-container {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 12px;
+    text-align: center;
+}
+
+/* Contact Section */
+#contact .w3-input {
+    border-radius: 4px;
+    padding: 12px;
+}
+
+#contact .w3-button {
+    border-radius: 4px;
+    padding: 12px 24px;
+    transition: background-color 0.3s;
+}
+
+#contact .w3-button:hover {
+    background-color: #4CAF50 !important;
+}
+
+/* Footer */
+footer i {
+    cursor: pointer;
+    transition: color 0.3s;
+    margin: 0 8px;
+}
+
+footer i:hover {
+    color: #4CAF50 !important;
+}
+
+footer a {
+    color: inherit;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #4CAF50;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 600px) {
+    .hero-title {
+        font-size: 48px !important;
+    }
+    
+    .hero-subtitle {
+        font-size: 24px !important;
+    }
+    
+    .character-card {
+        margin-bottom: 16px;
+    }
+    
+    .gallery-item {
+        margin-bottom: 16px;
+    }
+    
+    .episode-content {
+        flex-direction: column;
+    }
+    
+    .episode-image {
+        width: 100%;
+        height: 180px;
+    }
+}
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Button Animations */
+.w3-button {
+    transition: all 0.3s ease;
+}
+
+.w3-button:active {
+    transform: scale(0.95);
+}
+
+/* Section Spacing */
+section {
+    padding-top: 64px;
+    padding-bottom: 64px;
+}
+
+/* Typography Enhancements */
+.w3-wide {
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+.w3-opacity {
+    font-style: italic;
+    margin-bottom: 24px;
+}
