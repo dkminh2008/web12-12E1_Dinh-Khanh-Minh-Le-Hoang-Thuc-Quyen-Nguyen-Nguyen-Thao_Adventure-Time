@@ -18,7 +18,7 @@ Nguyễn Nguyễn Thảo – 12E1
 2. Phân công Trách nhiệm
 Đinh Khánh Minh: Xây dựng khung HTML, bố cục trang, liên kết điều hướng
 Lê Hoàng Thục Quyên: Thiết kế hình ảnh, chỉnh sửa assets, đóng góp nội dung mô tả
-Nguyễn Nguyên Thảo: Quản lý CSS, hiệu ứng giao diện, hoàn thiện phong cách trực quan
+Nguyễn Nguyên Thảo: Quản lý CSS, hiệu ứng giao diện, hoàn thiện phong cách trực quan, rà soát lại website
 
 C. **Hướng dẫn khởi chạy website**
 1. Cách chạy
